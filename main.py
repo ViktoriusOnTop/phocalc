@@ -58,3 +58,5 @@ plt.ylim(0, 105)
 plt.grid(True, linestyle='--', alpha=0.6)
 
 plt.show()
+# plt.savefig("phoken_drop_odds.png", dpi=300, bbox_inches="tight")
+# plt.show()
